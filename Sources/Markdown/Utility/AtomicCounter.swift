@@ -8,10 +8,12 @@
  See https://swift.org/CONTRIBUTORS.txt for Swift project authors
 */
 
+#if canImport(CAtomic)
 #if compiler(>=6.0)
 internal import CAtomic
 #else
 @_implementationOnly import CAtomic
+#endif
 #endif
 
 /// A wrapper for a 64-bit unsigned atomic singleton counter.

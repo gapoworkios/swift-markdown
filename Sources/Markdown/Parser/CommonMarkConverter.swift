@@ -7,9 +7,10 @@
  See https://swift.org/LICENSE.txt for license information
  See https://swift.org/CONTRIBUTORS.txt for Swift project authors
 */
-
+#if canImport(cmark_gfm)
 import cmark_gfm
 import cmark_gfm_extensions
+#endif
 import Foundation
 
 /// String-based CommonMark node type identifiers.
